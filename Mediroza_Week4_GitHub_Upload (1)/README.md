@@ -3,13 +3,7 @@
 ## Mediroza General Hospital
 
 
-**CLIENT | TARGET | ASSESSMENT WINDOW**
-
-- Mediroza General Hospital: https://medirozahospital.com — 5 days (project brief)
-
-Networkwalks Practical Project
-
-This assessment was conducted in the authorised, controlled training environment described in the project brief.
+## This assessment was conducted in the authorised, controlled training environment described in the project brief.
 
 ## 1. Executive Summary
 
