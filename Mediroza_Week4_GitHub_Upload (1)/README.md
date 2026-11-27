@@ -2,7 +2,6 @@
 
 ## Mediroza General Hospital
 
-**Week 4 Project | Black-box assessment | Batch B083**
 
 **CLIENT | TARGET | ASSESSMENT WINDOW**
 
@@ -340,9 +339,6 @@ The assessment confirmed an SQL injection authentication bypass, recovery of all
 
 11–13: The three pathology reports reviewed
 
-## Appendix B — References
-
-OWASP, “OWASP Testing Guide v3.0” (archived). Used as a historical reference for documenting the root cause, testing technique, risk and countermeasure.
 
 OWASP Web Security Testing Guide, “Reporting” (v4.2). Used as a supplementary reference for report structure and clear technical findings.
 
